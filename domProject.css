@@ -1,0 +1,72 @@
+ body{
+    justify-content: center;
+    margin: 0 auto;
+    align-items: center;
+
+ }
+ 
+ .bigbox{
+    height: 750px;
+    width : 550px;
+    border : 1px solid gray;
+    margin-top:0px;
+     border-radius: 10px;
+     padding-left: 2rem;
+     background-color: black;
+
+ }
+  
+ .box{
+    height:600px;
+    width:450px;
+    border:1px solid gray;
+    padding :1.3rem;
+    background-color: #201224;
+    border-radius:15px;
+ }
+
+ .colorbox{
+    height:150px;
+    width:400px;
+    border-radius:10px;
+    background-color: bisque;
+    text-align: center;
+    justify-content: center;
+    padding-top: 1rem;
+ }
+ .white{
+    color:white;
+ }
+ .btn{
+    height:40px;
+    width:100px;
+    border-radius:15px;
+    padding:0.5rem 1rem 0.5rem 1rem;
+    border:none;
+    color:white;
+    font-size:18px;
+ }
+ #inp{
+    height:40px;
+    width:350px;
+    border-radius:30px;
+    border:1px solid gray;
+    padding-left:1.5rem;
+ }
+  .mode{
+    display:flex;
+    gap:110px;
+  }
+ #mo{
+    height:40px;
+    width:200px;
+    border-radius:20px;
+    border:none;
+ }
+ #reset{
+    height:30px;
+    width:350px;
+    text-align:center;
+    justify-content: center;
+    border-radius: 20px;
+ }
